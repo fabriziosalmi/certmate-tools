@@ -13,7 +13,7 @@ Companion to [CertMate](https://github.com/fabriziosalmi/certmate), open-source 
 Part of the [CertMate](https://github.com/fabriziosalmi/certmate) ecosystem:
 
 - **[CertMate](https://github.com/fabriziosalmi/certmate)**: open-source SSL certificate management (API + UI).
-- **[certmate-agent](https://github.com/fabriziosalmi/certmate-agent)**: conversational assistant, a local LLM mapped 1:1 to CertMate's REST API, with RAG over the docs.
+- **[certmate-agent](https://github.com/fabriziosalmi/certmate-agent)**: documentation assistant for CertMate: a local LLM that answers from its docs. It does not connect to a running CertMate instance.
 - **[nis2-public](https://github.com/fabriziosalmi/nis2-public)**: NIS2 continuous posture management and remediation.
 
 **Enterprise / high-scale**: multi-tenant, mTLS, white-label and NIS2-aligned deployments are available through *CertMate-ng* (source-available, BSL 1.1, EU-built). Contact **fabrizio.salmi@gmail.com**.
@@ -33,7 +33,7 @@ Open [http://localhost:4321](http://localhost:4321).
 
 ## Stack
 
-- Astro 6 (SSG, file-based routing, one URL per tool)
+- Astro 7 (SSG, file-based routing, one URL per tool)
 - Tailwind v4 (CSS-first, Oxide engine)
 - TypeScript strict
 - `@peculiar/x509` + Web Crypto API for client-side X.509 parsing
