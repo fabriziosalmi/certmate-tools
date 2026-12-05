@@ -16,9 +16,11 @@ function urlEntry(path: string): string {
   const loc = `${SITE}${localizedPath(DEFAULT_LOCALE, path)}`;
   const alternates = LOCALES.map(
     (l) =>
+      // slopless-disable-next-line VBC-944 -- build-time sitemap; SITE and the locale paths are constants
       `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${localizedPath(l, path)}"/>`
   );
   alternates.push(
+    // slopless-disable-next-line VBC-944 -- build-time sitemap; SITE and the locale paths are constants
     `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${localizedPath(DEFAULT_LOCALE, path)}"/>`
   );
   return `  <url>
