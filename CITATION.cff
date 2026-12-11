@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: software
+message: "If you use certmate-tools in research, benchmarks, or production documentation, please cite it as below."
+title: "certmate-tools"
+abstract: "Free, privacy-first client-side TLS / certificate / ACME tools — companion to CertMate"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/certmate-tools"
+url: "https://github.com/fabriziosalmi/certmate-tools"
+license: "MIT"
+version: "0.2.4"
+date-released: "2026-09-29"
+keywords:
+  - "acme"
+  - "certmate"
+  - "csr"
+  - "ocsp"
+  - "privacy-first"
+  - "ssl"
+  - "tls"
+  - "certificate-tools"
+  - "ssl-certificates"
+  - "astro"
+  - "pki"
+  - "certificate-management"
+  - "open-source"
